@@ -35,10 +35,11 @@ body {
 
 
 header {
+
     background-color: var(--background-light);
     padding: 15px 0;
    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.05);
-    padding: 0px 60px;
+    padding: 20px 60px;
    ;
 
 
